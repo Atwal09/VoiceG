@@ -1,0 +1,33 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env & Secrets
+.env
+.env.local
+.env.*.local
+*.keystore
+*.jks
+google-services.json
+
+# Node / Web
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.log
+
+# Android / Gradle
+mobile-android/.gradle/
+mobile-android/local.properties
+mobile-android/**/build/
+*.apk
+*.aab
+*.dex
+
+# Docker volumes
+infrastructure/data/
